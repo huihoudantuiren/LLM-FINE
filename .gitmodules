@@ -1,0 +1,6 @@
+[submodule "Lucid"]
+	path = Lucid
+	url = /root/adaptive_bitrate_streaming_gpt2_5_epoch/Lucid
+[submodule "Lucid_sp_copy"]
+	path = Lucid_sp_copy
+	url = /root/adaptive_bitrate_streaming_gpt2_5_epoch/Lucid_sp_copy
